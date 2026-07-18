@@ -34,8 +34,12 @@ The **Breakup Recovery Simulator** is a supportive web application designed to h
 - **Gamification** to encourage consistent self-care
 
 The platform is designed to feel supportive, engaging, and emotionally intelligent while maintaining user privacy (no sign-up required, data stored locally).
-
----
+<img width="1362" height="639" alt="image" src="https://github.com/user-attachments/assets/d150af5b-4b5e-454f-b3cf-410e314272de" />
+<img width="1354" height="639" alt="image" src="https://github.com/user-attachments/assets/bd436f50-f815-40a5-9466-a9fcb04ddce4" />
+<img width="1365" height="642" alt="image" src="https://github.com/user-attachments/assets/33c3a81b-420d-4692-aacd-0fbb767989c9" />
+<img width="1361" height="637" alt="image" src="https://github.com/user-attachments/assets/fb40ff85-3b25-43c7-8982-dd8d321ca478" />
+<img width="1359" height="635" alt="image" src="https://github.com/user-attachments/assets/a2429cae-9e68-430c-8516-cadd4ec2eb3f" />
+<img width="1357" height="639" alt="image" src="https://github.com/user-attachments/assets/365407f1-5440-46b3-92ba-d5360445bb63" />
 
 ## ✨ Features
 
